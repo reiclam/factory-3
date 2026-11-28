@@ -1,0 +1,16 @@
+# AI温泉旅行の選び方室
+
+> AI温泉旅行の選び方室は、温泉地の人気順ではなく、泉質の特徴、食事の形、部屋での過ごし方から、自分に合う宿の型を判定する専門メディアです。源泉かけ流しや貸切風呂などの言葉の意味も整理し、高い宿が合うとは限らないことを前提に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/onsen-ryoko-fit/
+- https://reiclam.github.io/factory-3/onsen-ryoko-fit/tool/
+- https://reiclam.github.io/factory-3/onsen-ryoko-fit/guide1/
+- https://reiclam.github.io/factory-3/onsen-ryoko-fit/guide2/
+- https://reiclam.github.io/factory-3/onsen-ryoko-fit/plans/
+- https://reiclam.github.io/factory-3/onsen-ryoko-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI野菜の定期便の相談室
+
+> AI野菜の定期便の相談室は、野菜の定期便を考える人のために、基本料金と送料を合わせた月の総額と、届く量を食べきれるかという視点で案内する専門メディアです。定期便は便利ですが、食べきれずに捨てる量が多いと割高になり、近所の店で買う方が合う人には契約しなくていいという結論も正直に出します。休止や解約の条件も先に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/yasai-teibin/
+- https://reiclam.github.io/factory-3/yasai-teibin/tool/
+- https://reiclam.github.io/factory-3/yasai-teibin/guide1/
+- https://reiclam.github.io/factory-3/yasai-teibin/guide2/
+- https://reiclam.github.io/factory-3/yasai-teibin/plans/
+- https://reiclam.github.io/factory-3/yasai-teibin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

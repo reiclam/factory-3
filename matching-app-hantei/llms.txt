@@ -1,0 +1,16 @@
+# AIマッチングアプリ判定室
+
+> AIマッチングアプリ判定室は、マッチングアプリの有料プランに切り替えるべきか迷う人のために、目的と使い方から要否を判定する専門メディアです。有料機能はマッチング後のやり取りを助けるものが中心で、使い方によっては無料の範囲で十分な人もいます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/matching-app-hantei/
+- https://reiclam.github.io/factory-3/matching-app-hantei/tool/
+- https://reiclam.github.io/factory-3/matching-app-hantei/guide1/
+- https://reiclam.github.io/factory-3/matching-app-hantei/guide2/
+- https://reiclam.github.io/factory-3/matching-app-hantei/plans/
+- https://reiclam.github.io/factory-3/matching-app-hantei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

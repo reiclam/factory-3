@@ -1,0 +1,16 @@
+# AI見守りサービスの相談室
+
+> AI見守りサービスの相談室は、高齢者見守りサービスの月額総額（センサー・カメラ・訪問型の比較）について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。センサー型や訪問型など方式で月額と分かることが違い、選び方が分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/mimamori-cost/
+- https://reiclam.github.io/factory-3/mimamori-cost/tool/
+- https://reiclam.github.io/factory-3/mimamori-cost/guide1/
+- https://reiclam.github.io/factory-3/mimamori-cost/guide2/
+- https://reiclam.github.io/factory-3/mimamori-cost/plans/
+- https://reiclam.github.io/factory-3/mimamori-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

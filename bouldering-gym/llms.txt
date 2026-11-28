@@ -1,0 +1,16 @@
+# AIボルダリングの相談室
+
+> AIボルダリングの相談室は、ボルダリングを始める人のために、ジムの都度利用・月額パス・レンタルシューズ・自分のシューズ購入を総額で比べる専門メディアです。何回通えば月パスが得になるかの分かれ目を先に示し、週1回未満の人には都度利用の方が安いという結論も出します。指のけがを避ける頻度の考え方も扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/bouldering-gym/
+- https://reiclam.github.io/factory-3/bouldering-gym/tool/
+- https://reiclam.github.io/factory-3/bouldering-gym/guide1/
+- https://reiclam.github.io/factory-3/bouldering-gym/guide2/
+- https://reiclam.github.io/factory-3/bouldering-gym/plans/
+- https://reiclam.github.io/factory-3/bouldering-gym/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

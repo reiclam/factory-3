@@ -1,0 +1,16 @@
+# AI開店・開業祝いの相談室
+
+> AI開店・開業祝いの相談室は、開店祝いや開業祝いの金額と品選びで迷う人のために、関係と業種から目安を判定する専門メディアです。花の手配の時期や、店の置き場所への配慮まで一緒に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kaiten-iwai/
+- https://reiclam.github.io/factory-3/kaiten-iwai/tool/
+- https://reiclam.github.io/factory-3/kaiten-iwai/guide1/
+- https://reiclam.github.io/factory-3/kaiten-iwai/guide2/
+- https://reiclam.github.io/factory-3/kaiten-iwai/plans/
+- https://reiclam.github.io/factory-3/kaiten-iwai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

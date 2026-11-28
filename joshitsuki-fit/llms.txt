@@ -1,0 +1,16 @@
+# AI除湿機の相談室
+
+> AI除湿機の相談室は、部屋干しの洗濯物と部屋の湿気に困る人のために、除湿の方式と置き方を判定する専門メディアです。コンプレッサー式・デシカント式・ハイブリッド式は得意な季節が違い、方式を間違えると「乾かない」「暑い」「水を捨てるのが面倒」という不満が残ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/joshitsuki-fit/
+- https://reiclam.github.io/factory-3/joshitsuki-fit/tool/
+- https://reiclam.github.io/factory-3/joshitsuki-fit/guide1/
+- https://reiclam.github.io/factory-3/joshitsuki-fit/guide2/
+- https://reiclam.github.io/factory-3/joshitsuki-fit/plans/
+- https://reiclam.github.io/factory-3/joshitsuki-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

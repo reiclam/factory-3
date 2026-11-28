@@ -1,0 +1,16 @@
+# AI大人スイミングの相談室
+
+> AI大人スイミングの相談室は、子どもの習い事ではなく、大人が泳ぎを習い直す・運動として泳ぐための費用を比べる専門メディアです。スイミングスクールの月謝、総合ジムのプール利用、公営プールの都度払いを、道具代まで含めて計算します。25メートルを泳げるようになる目標が達成できた後は、安い通い方へ移る判断も扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/adult-swimming/
+- https://reiclam.github.io/factory-3/adult-swimming/tool/
+- https://reiclam.github.io/factory-3/adult-swimming/guide1/
+- https://reiclam.github.io/factory-3/adult-swimming/guide2/
+- https://reiclam.github.io/factory-3/adult-swimming/plans/
+- https://reiclam.github.io/factory-3/adult-swimming/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

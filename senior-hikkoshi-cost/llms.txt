@@ -1,0 +1,16 @@
+# AIシニアの引っ越し相談室
+
+> AIシニアの引っ越し相談室は、高齢者の住み替え引っ越し総額（荷物整理・不用品処分・新居のバリアフリー）について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。引っ越し代だけでなく荷物整理と処分、新居の手すりまで含めた総額が読めないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/senior-hikkoshi-cost/
+- https://reiclam.github.io/factory-3/senior-hikkoshi-cost/tool/
+- https://reiclam.github.io/factory-3/senior-hikkoshi-cost/guide1/
+- https://reiclam.github.io/factory-3/senior-hikkoshi-cost/guide2/
+- https://reiclam.github.io/factory-3/senior-hikkoshi-cost/plans/
+- https://reiclam.github.io/factory-3/senior-hikkoshi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

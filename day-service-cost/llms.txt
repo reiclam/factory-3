@@ -1,0 +1,16 @@
+# AIデイサービスの相談室
+
+> AIデイサービスの相談室は、デイサービス（通所介護）の月額自己負担と送迎・入浴の総額について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。利用料のほかに食事代や入浴加算が別だと知り、月の合計が見えないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/day-service-cost/
+- https://reiclam.github.io/factory-3/day-service-cost/tool/
+- https://reiclam.github.io/factory-3/day-service-cost/guide1/
+- https://reiclam.github.io/factory-3/day-service-cost/guide2/
+- https://reiclam.github.io/factory-3/day-service-cost/plans/
+- https://reiclam.github.io/factory-3/day-service-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

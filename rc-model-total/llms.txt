@@ -1,0 +1,16 @@
+# AIラジコンの相談室
+
+> AIラジコンの相談室は、大人がラジコンカーを始めたい・再開したい人のために、本体が完成品かキットかによる違いと、バッテリー・充電器などの走行に必要な用品まで含めた総額を示す専門メディアです。走らせる場所の確保も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/rc-model-total/
+- https://reiclam.github.io/factory-3/rc-model-total/tool/
+- https://reiclam.github.io/factory-3/rc-model-total/guide1/
+- https://reiclam.github.io/factory-3/rc-model-total/guide2/
+- https://reiclam.github.io/factory-3/rc-model-total/plans/
+- https://reiclam.github.io/factory-3/rc-model-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

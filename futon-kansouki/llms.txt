@@ -1,0 +1,16 @@
+# AI布団乾燥機の相談室
+
+> AI布団乾燥機の相談室は、布団の湿気やダニが気になる人のために、目的に合ったタイプと総額を計算する専門メディアです。週1回の使用なら高機能モデルは要りませんし、布団の枚数が多い家庭は宅配クリーニングの方が合う場合もあります。買わない選択肢も同じ表に載せています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/futon-kansouki/
+- https://reiclam.github.io/factory-3/futon-kansouki/tool/
+- https://reiclam.github.io/factory-3/futon-kansouki/guide1/
+- https://reiclam.github.io/factory-3/futon-kansouki/guide2/
+- https://reiclam.github.io/factory-3/futon-kansouki/plans/
+- https://reiclam.github.io/factory-3/futon-kansouki/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

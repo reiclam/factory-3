@@ -1,0 +1,16 @@
+# AI電気圧力鍋の相談室
+
+> AI電気圧力鍋の相談室は、電気圧力鍋の購入を考える人のために、煮込み料理を作る頻度から必要かどうかを判定し、本体と付属品の総額を計算する専門メディアです。普通の鍋とコンロでも煮込みはでき、週に一度も煮込まない人には買わなくていいという結論も正直に出します。容量の選び方と、内鍋の交換費用まで含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/atsuryoku-nabe/
+- https://reiclam.github.io/factory-3/atsuryoku-nabe/tool/
+- https://reiclam.github.io/factory-3/atsuryoku-nabe/guide1/
+- https://reiclam.github.io/factory-3/atsuryoku-nabe/guide2/
+- https://reiclam.github.io/factory-3/atsuryoku-nabe/plans/
+- https://reiclam.github.io/factory-3/atsuryoku-nabe/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

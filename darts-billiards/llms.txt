@@ -1,0 +1,16 @@
+# AIダーツとビリヤードの相談室
+
+> AIダーツとビリヤードの相談室は、大人の趣味としてダーツとビリヤードを始める人のために、自分の道具を持つ費用と、店舗でのプレー料金の総額を比べる専門メディアです。道具は安く始められる一方で、プレー料金が継続費の中心になる点を示します。自宅にダーツボードを置く形と店舗で遊ぶ形の違いも扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/darts-billiards/
+- https://reiclam.github.io/factory-3/darts-billiards/tool/
+- https://reiclam.github.io/factory-3/darts-billiards/guide1/
+- https://reiclam.github.io/factory-3/darts-billiards/guide2/
+- https://reiclam.github.io/factory-3/darts-billiards/plans/
+- https://reiclam.github.io/factory-3/darts-billiards/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

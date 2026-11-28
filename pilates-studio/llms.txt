@@ -1,0 +1,16 @@
+# AIピラティスの相談室
+
+> AIピラティスの相談室は、資格取得ではなく、習う側としてピラティスに通う人のために、マシンピラティスとマット、グループとパーソナルの料金差を総額で比べる専門メディアです。月謝の安さだけでなく、予約の取りやすさや回数の消化条件まで含めて判断します。自宅の動画で足りる人には、入会しなくていいという結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/pilates-studio/
+- https://reiclam.github.io/factory-3/pilates-studio/tool/
+- https://reiclam.github.io/factory-3/pilates-studio/guide1/
+- https://reiclam.github.io/factory-3/pilates-studio/guide2/
+- https://reiclam.github.io/factory-3/pilates-studio/plans/
+- https://reiclam.github.io/factory-3/pilates-studio/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

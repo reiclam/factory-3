@@ -1,0 +1,16 @@
+# AIスポーツ観戦の相談室
+
+> AIスポーツ観戦の相談室は、野球・サッカー・バスケットボールなどの観戦にかかる費用を、チケット代・遠征の交通と宿泊・配信サービスの契約まで合算して見える化する専門メディアです。現地観戦の回数と配信の組み合わせで総額がどう変わるかを示し、行き過ぎた遠征で家計を圧迫しないための上限の決め方も扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/sports-watching/
+- https://reiclam.github.io/factory-3/sports-watching/tool/
+- https://reiclam.github.io/factory-3/sports-watching/guide1/
+- https://reiclam.github.io/factory-3/sports-watching/guide2/
+- https://reiclam.github.io/factory-3/sports-watching/plans/
+- https://reiclam.github.io/factory-3/sports-watching/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

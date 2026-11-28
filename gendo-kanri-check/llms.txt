@@ -1,0 +1,16 @@
+# AI支給限度額の相談室
+
+> AI支給限度額の相談室は、介護保険の支給限度額の管理と自己負担が跳ね上がる使い方のチェックについて、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。支給限度額を超えた分が全額自己負担になる仕組みを知らず、組み合わせを誤ったという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/gendo-kanri-check/
+- https://reiclam.github.io/factory-3/gendo-kanri-check/tool/
+- https://reiclam.github.io/factory-3/gendo-kanri-check/guide1/
+- https://reiclam.github.io/factory-3/gendo-kanri-check/guide2/
+- https://reiclam.github.io/factory-3/gendo-kanri-check/plans/
+- https://reiclam.github.io/factory-3/gendo-kanri-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

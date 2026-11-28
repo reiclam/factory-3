@@ -1,0 +1,16 @@
+# AIドライヤーの相談室
+
+> AIドライヤーの相談室は、ドライヤーの買い替えで迷う人のために、髪の量・長さと使い方から合うタイプを判定する専門メディアです。高価格帯のケア機能は、髪の状態によって体感が分かれます。速乾・うるおい・軽さのどれを優先するかで、答えは変わります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/hair-dryer/
+- https://reiclam.github.io/factory-3/hair-dryer/tool/
+- https://reiclam.github.io/factory-3/hair-dryer/guide1/
+- https://reiclam.github.io/factory-3/hair-dryer/guide2/
+- https://reiclam.github.io/factory-3/hair-dryer/plans/
+- https://reiclam.github.io/factory-3/hair-dryer/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

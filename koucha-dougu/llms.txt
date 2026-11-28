@@ -1,0 +1,16 @@
+# AI紅茶・日本茶の相談室
+
+> AI紅茶・日本茶の相談室は、紅茶や日本茶を趣味として始めたい人のために、ポットや急須などの道具の総額を計算する専門メディアです。道具は少なく始められ、茶葉の鮮度と淹れ方の方が味への影響は大きいという順番を示します。両方を一度にそろえる必要はなく、飲む頻度が高い方から始める結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/koucha-dougu/
+- https://reiclam.github.io/factory-3/koucha-dougu/tool/
+- https://reiclam.github.io/factory-3/koucha-dougu/guide1/
+- https://reiclam.github.io/factory-3/koucha-dougu/guide2/
+- https://reiclam.github.io/factory-3/koucha-dougu/plans/
+- https://reiclam.github.io/factory-3/koucha-dougu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

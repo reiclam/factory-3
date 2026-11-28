@@ -1,0 +1,16 @@
+# AI日本酒の相談室
+
+> AI日本酒の相談室は、日本酒を趣味として始めたい人のために、酒器と保存の道具の総額と、ボトルの買い方を案内する専門メディアです。日本酒は鮮度が大切で、買い置きのしすぎが味を落とします。立派な酒器をそろえるより先に、冷蔵保存の環境と飲むペースに合った買い方が大切だという順番を示し、酒器は少数から始める結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/sake-start/
+- https://reiclam.github.io/factory-3/sake-start/tool/
+- https://reiclam.github.io/factory-3/sake-start/guide1/
+- https://reiclam.github.io/factory-3/sake-start/guide2/
+- https://reiclam.github.io/factory-3/sake-start/plans/
+- https://reiclam.github.io/factory-3/sake-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

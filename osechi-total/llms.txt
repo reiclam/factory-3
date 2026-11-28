@@ -1,0 +1,16 @@
+# AIおせちの相談室
+
+> AIおせちの相談室は、おせちの購入を考える人のために、段数・人数・送料を含めた総額と、家で作る場合との違いを案内する専門メディアです。おせちは早割と通常価格の差が大きく、写真の印象だけで選ぶと量が足りない失敗も目立ちます。帰省で人数が減る年は買わない、あるいは小さくするという結論も含めて、年の瀬の判断を助けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/osechi-total/
+- https://reiclam.github.io/factory-3/osechi-total/tool/
+- https://reiclam.github.io/factory-3/osechi-total/guide1/
+- https://reiclam.github.io/factory-3/osechi-total/guide2/
+- https://reiclam.github.io/factory-3/osechi-total/plans/
+- https://reiclam.github.io/factory-3/osechi-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

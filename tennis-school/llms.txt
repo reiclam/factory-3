@@ -1,0 +1,16 @@
+# AIテニススクールの相談室
+
+> AIテニススクールの相談室は、大人がテニスを始める・再開するための費用を、スクール月謝と道具とコート利用料の合算で比べる専門メディアです。スクールに通わず仲間とコートを借りる形や、インドアとアウトドアの料金差も扱います。ラケットを買う前にレンタルで続けられるか確かめる順番も含め、無駄のない始め方を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/tennis-school/
+- https://reiclam.github.io/factory-3/tennis-school/tool/
+- https://reiclam.github.io/factory-3/tennis-school/guide1/
+- https://reiclam.github.io/factory-3/tennis-school/guide2/
+- https://reiclam.github.io/factory-3/tennis-school/plans/
+- https://reiclam.github.io/factory-3/tennis-school/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

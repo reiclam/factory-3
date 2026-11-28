@@ -1,0 +1,16 @@
+# AI内祝い・お返しの相談室
+
+> AI内祝い・お返しの相談室は、出産祝いや結婚祝いをいただいた人のために、お返しの人数と相場の割合から総額を計算する専門メディアです。お返しは相手ごとに金額が違い、送料と包装も積み上がります。半返しの慣習にとらわれすぎず、相手との関係で調整する考え方も示し、品物選びで失礼のない進め方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/uchiiwai-gaeshi/
+- https://reiclam.github.io/factory-3/uchiiwai-gaeshi/tool/
+- https://reiclam.github.io/factory-3/uchiiwai-gaeshi/guide1/
+- https://reiclam.github.io/factory-3/uchiiwai-gaeshi/guide2/
+- https://reiclam.github.io/factory-3/uchiiwai-gaeshi/plans/
+- https://reiclam.github.io/factory-3/uchiiwai-gaeshi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

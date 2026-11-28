@@ -1,0 +1,16 @@
+# AIタブレットの相談室
+
+> AIタブレットの相談室は、一般用途のタブレットを検討する人のために、用途から合う画面サイズと周辺機器を判定する専門メディアです。学習専用の子ども向けとは別に、大人の動画視聴・読書・手書きメモ・簡易な仕事に絞ります。スマホとパソコンで足りる人には、その結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/tablet-ippan/
+- https://reiclam.github.io/factory-3/tablet-ippan/tool/
+- https://reiclam.github.io/factory-3/tablet-ippan/guide1/
+- https://reiclam.github.io/factory-3/tablet-ippan/guide2/
+- https://reiclam.github.io/factory-3/tablet-ippan/plans/
+- https://reiclam.github.io/factory-3/tablet-ippan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

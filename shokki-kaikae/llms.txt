@@ -1,0 +1,16 @@
+# AI食器の相談室
+
+> AI食器の相談室は、引っ越しや結婚、食器の欠けをきっかけに食器を買い替えたい人のために、家族分をそろえた場合の総額を品目ごとに計算する専門メディアです。食器は一個の価格が小さく見えても、家族分と品目数で総額が膨らみます。全部を一新する必要はなく、欠けた物と毎日使う物だけ替える結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/shokki-kaikae/
+- https://reiclam.github.io/factory-3/shokki-kaikae/tool/
+- https://reiclam.github.io/factory-3/shokki-kaikae/guide1/
+- https://reiclam.github.io/factory-3/shokki-kaikae/guide2/
+- https://reiclam.github.io/factory-3/shokki-kaikae/plans/
+- https://reiclam.github.io/factory-3/shokki-kaikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

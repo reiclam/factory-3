@@ -1,0 +1,16 @@
+# AIトライアスロンの相談室
+
+> AIトライアスロンの相談室は、トライアスロンを始めたい人のために、スイム・バイク・ランの3種目分の道具代と、大会の参加費と遠征費を距離別に計算する専門メディアです。いきなり長い距離と高額な自転車から入る失敗を防ぎ、短い距離と手持ちの道具で始められる形を示します。3種目を続ける時間の確保が難しい人には、単一種目の大会で十分という判断も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/triathlon-start/
+- https://reiclam.github.io/factory-3/triathlon-start/tool/
+- https://reiclam.github.io/factory-3/triathlon-start/guide1/
+- https://reiclam.github.io/factory-3/triathlon-start/guide2/
+- https://reiclam.github.io/factory-3/triathlon-start/plans/
+- https://reiclam.github.io/factory-3/triathlon-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

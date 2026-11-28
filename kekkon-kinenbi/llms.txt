@@ -1,0 +1,16 @@
+# AI結婚記念日の相談室
+
+> AI結婚記念日の相談室は、結婚記念日や銀婚式などの節目を祝いたい夫婦のために、食事から贈り物、旅行、写真までの費用を祝い方別に計算する専門メディアです。毎年の小さな祝いと、節目の大きな祝いの両方の組み立てを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kekkon-kinenbi/
+- https://reiclam.github.io/factory-3/kekkon-kinenbi/tool/
+- https://reiclam.github.io/factory-3/kekkon-kinenbi/guide1/
+- https://reiclam.github.io/factory-3/kekkon-kinenbi/guide2/
+- https://reiclam.github.io/factory-3/kekkon-kinenbi/plans/
+- https://reiclam.github.io/factory-3/kekkon-kinenbi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

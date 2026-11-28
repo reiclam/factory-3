@@ -1,0 +1,16 @@
+# AIバリアフリー旅行の費用室
+
+> AIバリアフリー旅行の費用室は、車椅子を使う家族や高齢の家族との旅行について、介護タクシー、バリアフリー客室、福祉用具のレンタル、付き添いの費用まで含めて総額を計算する専門メディアです。行けるかどうかを費用と条件の両面で整理し、無理のない行程作りを支えます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/barrierfree-ryoko-cost/
+- https://reiclam.github.io/factory-3/barrierfree-ryoko-cost/tool/
+- https://reiclam.github.io/factory-3/barrierfree-ryoko-cost/guide1/
+- https://reiclam.github.io/factory-3/barrierfree-ryoko-cost/guide2/
+- https://reiclam.github.io/factory-3/barrierfree-ryoko-cost/plans/
+- https://reiclam.github.io/factory-3/barrierfree-ryoko-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

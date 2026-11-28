@@ -1,0 +1,16 @@
+# AI卓球の相談室
+
+> AI卓球の相談室は、大人が卓球を始める・再開するための費用を、ラケットとラバーの維持費、教室の受講料、卓球場や体育館の台利用料まで含めて比べる専門メディアです。用具の価格差が大きく見える理由と、貼り替えという継続費の読み方を扱います。健康づくりの軽い打ち合いなら、高額な用具は要らないという判断も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/table-tennis-play/
+- https://reiclam.github.io/factory-3/table-tennis-play/tool/
+- https://reiclam.github.io/factory-3/table-tennis-play/guide1/
+- https://reiclam.github.io/factory-3/table-tennis-play/guide2/
+- https://reiclam.github.io/factory-3/table-tennis-play/plans/
+- https://reiclam.github.io/factory-3/table-tennis-play/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

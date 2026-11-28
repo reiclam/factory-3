@@ -1,0 +1,16 @@
+# AI結納・顔合わせの相談室
+
+> AI結納・顔合わせの相談室は、両家の顔合わせや結納にかかる費用を知りたい人のために、略式の食事会から正式な結納まで進め方別に総額を計算する専門メディアです。結納金のように家ごとに考え方が違う項目も、内訳として見えるようにします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/yuino-kaoawase/
+- https://reiclam.github.io/factory-3/yuino-kaoawase/tool/
+- https://reiclam.github.io/factory-3/yuino-kaoawase/guide1/
+- https://reiclam.github.io/factory-3/yuino-kaoawase/guide2/
+- https://reiclam.github.io/factory-3/yuino-kaoawase/plans/
+- https://reiclam.github.io/factory-3/yuino-kaoawase/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

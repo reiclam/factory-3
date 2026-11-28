@@ -1,0 +1,16 @@
+# AI衣類乾燥機の相談室
+
+> AI衣類乾燥機の相談室は、洗濯機とは別置きの衣類乾燥機を検討する人のために、電気式とガス式の総額を工事費込みで計算する専門メディアです。ガス式は速い反面、工事費と設置条件で総額が大きく変わります。本体価格だけの比較で決めると失敗する家電です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/iryo-kansouki/
+- https://reiclam.github.io/factory-3/iryo-kansouki/tool/
+- https://reiclam.github.io/factory-3/iryo-kansouki/guide1/
+- https://reiclam.github.io/factory-3/iryo-kansouki/guide2/
+- https://reiclam.github.io/factory-3/iryo-kansouki/plans/
+- https://reiclam.github.io/factory-3/iryo-kansouki/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

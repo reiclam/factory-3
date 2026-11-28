@@ -1,0 +1,16 @@
+# AIeスポーツ環境の相談室
+
+> AIeスポーツ環境の相談室は、ゲーミングPC本体の相談とは切り分け、モニター・ゲーミングチェア・マウスやキーボード・ヘッドセットといった周辺環境をそろえる総額を扱う専門メディアです。競技タイトルごとに効く機器が違う点や、買い替える順番の優先順位を示します。配信や大会に出ない人には、最低限の構成で十分という結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/esports-gear/
+- https://reiclam.github.io/factory-3/esports-gear/tool/
+- https://reiclam.github.io/factory-3/esports-gear/guide1/
+- https://reiclam.github.io/factory-3/esports-gear/guide2/
+- https://reiclam.github.io/factory-3/esports-gear/plans/
+- https://reiclam.github.io/factory-3/esports-gear/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

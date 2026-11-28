@@ -1,0 +1,16 @@
+# AI法事・法要の相談室
+
+> AI法事・法要の相談室は、初めて法事を営む施主のために、お布施から会食、引き物、会場費までを進め方別に計算する専門メディアです。項目ごとの目安が見えることで、親族との相談や会場選びが進めやすくなります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/houji-total/
+- https://reiclam.github.io/factory-3/houji-total/tool/
+- https://reiclam.github.io/factory-3/houji-total/guide1/
+- https://reiclam.github.io/factory-3/houji-total/guide2/
+- https://reiclam.github.io/factory-3/houji-total/plans/
+- https://reiclam.github.io/factory-3/houji-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

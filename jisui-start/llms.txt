@@ -1,0 +1,16 @@
+# AI自炊の相談室
+
+> AI自炊の相談室は、一人暮らしや転勤、子どもの独立をきっかけに自炊を始めたい人のために、最初にそろえる道具と調味料の総額を計算する専門メディアです。「自炊は節約になる」と言われても、初期費用が見えなければ外食と比べられません。週に何回作るかで必要な道具は変わり、週1回なら最小構成で十分という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/jisui-start/
+- https://reiclam.github.io/factory-3/jisui-start/tool/
+- https://reiclam.github.io/factory-3/jisui-start/guide1/
+- https://reiclam.github.io/factory-3/jisui-start/guide2/
+- https://reiclam.github.io/factory-3/jisui-start/plans/
+- https://reiclam.github.io/factory-3/jisui-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

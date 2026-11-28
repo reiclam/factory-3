@@ -1,0 +1,16 @@
+# AIザックの相談室
+
+> AIザックの相談室は、登山や旅行で使うバックパック（ザック）の購入を考える人のために、泊数と荷物量から必要な容量を逆算し、レインカバーや収納用品まで含めた総額を示す専門メディアです。背負い心地の確認方法も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/zack-total/
+- https://reiclam.github.io/factory-3/zack-total/tool/
+- https://reiclam.github.io/factory-3/zack-total/guide1/
+- https://reiclam.github.io/factory-3/zack-total/guide2/
+- https://reiclam.github.io/factory-3/zack-total/plans/
+- https://reiclam.github.io/factory-3/zack-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

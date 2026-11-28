@@ -1,0 +1,16 @@
+# AIプロジェクターの相談室
+
+> AIプロジェクターの相談室は、家庭用プロジェクターを検討する人のために、部屋の条件から合う機種のタイプを判定する専門メディアです。明るさの数字比べより先に、昼間の部屋の明るさ・壁までの距離・天井に映せるかで選択肢が決まります。条件に合わない高性能機は勧めません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/projector-fit/
+- https://reiclam.github.io/factory-3/projector-fit/tool/
+- https://reiclam.github.io/factory-3/projector-fit/guide1/
+- https://reiclam.github.io/factory-3/projector-fit/guide2/
+- https://reiclam.github.io/factory-3/projector-fit/plans/
+- https://reiclam.github.io/factory-3/projector-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIセカンド冷凍庫の相談室
+
+> AIセカンド冷凍庫の相談室は、冷凍庫の追加購入を考える人のために、本体価格だけでなく設置と電気代まで含めた総額を計算する専門メディアです。まとめ買いやふるさと納税の返礼品で冷蔵庫が一杯になる悩みは多い一方、置き場所と騒音、霜取りの方式で失敗も目立ちます。冷凍の仕方を工夫すれば買わなくて済む場合もあり、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/reikouko/
+- https://reiclam.github.io/factory-3/reikouko/tool/
+- https://reiclam.github.io/factory-3/reikouko/guide1/
+- https://reiclam.github.io/factory-3/reikouko/guide2/
+- https://reiclam.github.io/factory-3/reikouko/plans/
+- https://reiclam.github.io/factory-3/reikouko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

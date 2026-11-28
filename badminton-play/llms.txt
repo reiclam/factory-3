@@ -1,0 +1,16 @@
+# AIバドミントンの相談室
+
+> AIバドミントンの相談室は、大人がバドミントンを始める・再開するための費用を、道具代と体育館・サークルの参加費まで含めて比べる専門メディアです。ラケットの価格差が大きい理由や、シャトルという消耗品の負担の読み方を扱います。体育館の個人利用で十分な人には、サークルに入らなくていいという判断も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/badminton-play/
+- https://reiclam.github.io/factory-3/badminton-play/tool/
+- https://reiclam.github.io/factory-3/badminton-play/guide1/
+- https://reiclam.github.io/factory-3/badminton-play/guide2/
+- https://reiclam.github.io/factory-3/badminton-play/plans/
+- https://reiclam.github.io/factory-3/badminton-play/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

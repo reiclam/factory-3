@@ -1,0 +1,16 @@
+# AIレンタカー旅行の総額室
+
+> AIレンタカー旅行の総額室は、レンタカーの表示料金に乗りやすい免責補償、ガソリン代、高速料金、駐車場代、乗り捨て料金までを足して、旅行1回あたりの総額を計算する専門メディアです。電車と宿を組み替える判断も含め、車が本当に得か・楽かを総額で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/rentacar-ryoko-total/
+- https://reiclam.github.io/factory-3/rentacar-ryoko-total/tool/
+- https://reiclam.github.io/factory-3/rentacar-ryoko-total/guide1/
+- https://reiclam.github.io/factory-3/rentacar-ryoko-total/guide2/
+- https://reiclam.github.io/factory-3/rentacar-ryoko-total/plans/
+- https://reiclam.github.io/factory-3/rentacar-ryoko-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

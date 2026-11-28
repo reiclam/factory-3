@@ -1,0 +1,16 @@
+# AI鍋・フライパンの相談室
+
+> AI鍋・フライパンの相談室は、フライパンの焦げ付きや鍋の買い替えを考える人のために、本当に替えるべき物だけを絞って総額を計算する専門メディアです。焦げ付きは手入れで直る場合もあり、全部を一度に買い替える必要はありません。IHとガスの熱源の違い、重さと大きさの実用面も含めて案内し、まだ替えなくていい物はその結論を出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/nabe-frypan/
+- https://reiclam.github.io/factory-3/nabe-frypan/tool/
+- https://reiclam.github.io/factory-3/nabe-frypan/guide1/
+- https://reiclam.github.io/factory-3/nabe-frypan/guide2/
+- https://reiclam.github.io/factory-3/nabe-frypan/plans/
+- https://reiclam.github.io/factory-3/nabe-frypan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

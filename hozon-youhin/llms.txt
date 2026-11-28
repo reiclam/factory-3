@@ -1,0 +1,16 @@
+# AI保存用品の相談室
+
+> AI保存用品の相談室は、食品ロスを減らしたい人のために、真空パック機や保存容器などの保存用品の総額と、実際に減らせる無駄の量を比べて案内する専門メディアです。保存用品は「買えば節約」という単純な話ではなく、今の廃棄の量が少ない家では買わなくていい場合もあります。捨てている物の内訳から必要な道具だけを絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/hozon-youhin/
+- https://reiclam.github.io/factory-3/hozon-youhin/tool/
+- https://reiclam.github.io/factory-3/hozon-youhin/guide1/
+- https://reiclam.github.io/factory-3/hozon-youhin/guide2/
+- https://reiclam.github.io/factory-3/hozon-youhin/plans/
+- https://reiclam.github.io/factory-3/hozon-youhin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI旅行予約タイミングの判定室
+
+> AI旅行予約タイミングの判定室は、航空券とホテルをいつ予約すべきかを、日程の確定度、価格変動の幅、変更・取消の条件からチェックする専門メディアです。『早割が常に正解』ではなく、予定の固さに合わせて買う時期を判断する材料を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ryoko-yoyaku-timing/
+- https://reiclam.github.io/factory-3/ryoko-yoyaku-timing/tool/
+- https://reiclam.github.io/factory-3/ryoko-yoyaku-timing/guide1/
+- https://reiclam.github.io/factory-3/ryoko-yoyaku-timing/guide2/
+- https://reiclam.github.io/factory-3/ryoko-yoyaku-timing/plans/
+- https://reiclam.github.io/factory-3/ryoko-yoyaku-timing/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

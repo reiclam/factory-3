@@ -1,0 +1,16 @@
+# AIスケートの相談室
+
+> AIスケートの相談室は、大人と親子のアイススケートについて、教室の月謝、リンクの滑走料と貸靴代、自分のスケート靴を買う判断までを総額で比べる専門メディアです。季節営業のリンクと通年リンクで通い方が変わる点も扱います。たまに滑るだけなら貸靴で十分という結論も、回数から正直に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ice-skating/
+- https://reiclam.github.io/factory-3/ice-skating/tool/
+- https://reiclam.github.io/factory-3/ice-skating/guide1/
+- https://reiclam.github.io/factory-3/ice-skating/guide2/
+- https://reiclam.github.io/factory-3/ice-skating/plans/
+- https://reiclam.github.io/factory-3/ice-skating/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

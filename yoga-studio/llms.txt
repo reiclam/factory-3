@@ -1,0 +1,16 @@
+# AIヨガスタジオの相談室
+
+> AIヨガスタジオの相談室は、インストラクター資格の話ではなく、習う側としてヨガスタジオに通う人のために、月謝・回数券・入会金・ウェアやマットの費用まで含めた総額を比べる専門メディアです。通い放題の元が取れる頻度から逆算し、月2回しか行けない人には回数券やオンラインの方が合うという結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/yoga-studio/
+- https://reiclam.github.io/factory-3/yoga-studio/tool/
+- https://reiclam.github.io/factory-3/yoga-studio/guide1/
+- https://reiclam.github.io/factory-3/yoga-studio/guide2/
+- https://reiclam.github.io/factory-3/yoga-studio/plans/
+- https://reiclam.github.io/factory-3/yoga-studio/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI配食サービスの相談室
+
+> AI配食サービスの相談室は、高齢者向け配食サービスの月額総額（宅配弁当・冷凍弁当・塩分調整食）について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。1食単価は安く見えても毎日頼むと月額がいくらになり、治療食対応の違いも分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/haishoku-senior/
+- https://reiclam.github.io/factory-3/haishoku-senior/tool/
+- https://reiclam.github.io/factory-3/haishoku-senior/guide1/
+- https://reiclam.github.io/factory-3/haishoku-senior/guide2/
+- https://reiclam.github.io/factory-3/haishoku-senior/plans/
+- https://reiclam.github.io/factory-3/haishoku-senior/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI肉の定期便の相談室
+
+> AI肉の定期便の相談室は、肉の定期便を考える人のために、月の総額と届く量が冷凍庫に収まるかどうかを合わせて案内する専門メディアです。肉の定期便は単価の魅力が先行しがちですが、冷凍庫に入らず品質を落としたり、食べるペースと合わずに溜め込んだりする失敗が目立ちます。冷凍庫の追加が要る場合はその費用も含め、割に合わない人には契約しなくていい結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/niku-teibin/
+- https://reiclam.github.io/factory-3/niku-teibin/tool/
+- https://reiclam.github.io/factory-3/niku-teibin/guide1/
+- https://reiclam.github.io/factory-3/niku-teibin/guide2/
+- https://reiclam.github.io/factory-3/niku-teibin/plans/
+- https://reiclam.github.io/factory-3/niku-teibin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

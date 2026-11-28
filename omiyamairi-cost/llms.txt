@@ -1,0 +1,16 @@
+# AIお宮参りの相談室
+
+> AIお宮参りの相談室は、赤ちゃんのお宮参りにかかる費用を知りたい家族のために、祈祷料から衣装、写真、食事会までを進め方別に計算する専門メディアです。簡素に済ませる形も、両家で祝う形も、どちらも正直に総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/omiyamairi-cost/
+- https://reiclam.github.io/factory-3/omiyamairi-cost/tool/
+- https://reiclam.github.io/factory-3/omiyamairi-cost/guide1/
+- https://reiclam.github.io/factory-3/omiyamairi-cost/guide2/
+- https://reiclam.github.io/factory-3/omiyamairi-cost/plans/
+- https://reiclam.github.io/factory-3/omiyamairi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

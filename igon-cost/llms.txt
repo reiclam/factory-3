@@ -1,0 +1,16 @@
+# AI遺言作成の相談室
+
+> AI遺言作成の相談室は、遺言書作成の費用総額（自筆・公正証書・専門家報酬）と保管制度について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。自筆と公正証書で費用と確実性がどう違い、専門家の報酬がいくらか分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/igon-cost/
+- https://reiclam.github.io/factory-3/igon-cost/tool/
+- https://reiclam.github.io/factory-3/igon-cost/guide1/
+- https://reiclam.github.io/factory-3/igon-cost/guide2/
+- https://reiclam.github.io/factory-3/igon-cost/plans/
+- https://reiclam.github.io/factory-3/igon-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

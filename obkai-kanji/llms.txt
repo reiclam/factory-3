@@ -1,0 +1,16 @@
+# AI OB会・クラス会幹事の相談室
+
+> AI OB会・クラス会幹事の相談室は、部活のOB会やクラス会の幹事を頼まれた人のために、準備の進み具合から進め方を判定する専門メディアです。同窓会より小さい集まり特有の、連絡網の欠けや会計の一人負担を先に切り分けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/obkai-kanji/
+- https://reiclam.github.io/factory-3/obkai-kanji/tool/
+- https://reiclam.github.io/factory-3/obkai-kanji/guide1/
+- https://reiclam.github.io/factory-3/obkai-kanji/guide2/
+- https://reiclam.github.io/factory-3/obkai-kanji/plans/
+- https://reiclam.github.io/factory-3/obkai-kanji/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

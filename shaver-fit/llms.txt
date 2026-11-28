@@ -1,0 +1,16 @@
+# AIシェーバーの相談室
+
+> AIシェーバーの相談室は、電動シェーバーの買い替えで迷う人のために、本体と替刃を含めた総額を計算する専門メディアです。往復式と回転式は肌への当たり方が違い、濃さと肌の弱さで向き不向きが分かれます。替刃の価格まで見てから選ぶ物差しを用意します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/shaver-fit/
+- https://reiclam.github.io/factory-3/shaver-fit/tool/
+- https://reiclam.github.io/factory-3/shaver-fit/guide1/
+- https://reiclam.github.io/factory-3/shaver-fit/guide2/
+- https://reiclam.github.io/factory-3/shaver-fit/plans/
+- https://reiclam.github.io/factory-3/shaver-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

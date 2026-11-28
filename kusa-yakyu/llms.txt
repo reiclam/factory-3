@@ -1,0 +1,16 @@
+# AI草野球の相談室
+
+> AI草野球の相談室は、大人の草野球にかかる費用を、グラウンド代の分担・リーグや大会の参加費・バットやグラブの道具代・ユニフォームまで含めて比べる専門メディアです。チーム運営側の集金の仕組みと、個人で参加できる助っ人や練習会の形も扱います。道具は高額なものから買わず、参加頻度に合わせてそろえる順番を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kusa-yakyu/
+- https://reiclam.github.io/factory-3/kusa-yakyu/tool/
+- https://reiclam.github.io/factory-3/kusa-yakyu/guide1/
+- https://reiclam.github.io/factory-3/kusa-yakyu/guide2/
+- https://reiclam.github.io/factory-3/kusa-yakyu/plans/
+- https://reiclam.github.io/factory-3/kusa-yakyu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

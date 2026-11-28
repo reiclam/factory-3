@@ -1,0 +1,16 @@
+# AIフルートの相談室
+
+> AIフルートの相談室は、大人がフルートを始めたい人のために、本体の素材や仕様の違いと、調整やレッスンなどの続ける費用まで含めた総額を示す専門メディアです。教室のレンタルから始める方法も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/flute-start/
+- https://reiclam.github.io/factory-3/flute-start/tool/
+- https://reiclam.github.io/factory-3/flute-start/guide1/
+- https://reiclam.github.io/factory-3/flute-start/guide2/
+- https://reiclam.github.io/factory-3/flute-start/plans/
+- https://reiclam.github.io/factory-3/flute-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

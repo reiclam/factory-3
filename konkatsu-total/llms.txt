@@ -1,0 +1,16 @@
+# AI婚活の総額相談室
+
+> AI婚活の総額相談室は、結婚相談所と婚活アプリのどちらで活動するか迷う人のために、成婚までに必要な費用を期間別に計算する専門メディアです。月会費の安さだけで選ぶと、成婚料やお見合い料を含めた総額で逆転することがあります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/konkatsu-total/
+- https://reiclam.github.io/factory-3/konkatsu-total/tool/
+- https://reiclam.github.io/factory-3/konkatsu-total/guide1/
+- https://reiclam.github.io/factory-3/konkatsu-total/guide2/
+- https://reiclam.github.io/factory-3/konkatsu-total/plans/
+- https://reiclam.github.io/factory-3/konkatsu-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

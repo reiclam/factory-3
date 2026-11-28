@@ -1,0 +1,16 @@
+# AI海外旅行の総額室
+
+> AI海外旅行の総額室は、ツアーや航空券の表示価格に乗りやすい追加費用——燃油サーチャージ、空港諸税、旅行保険、通信、現地の移動と食費——までを一枚で計算する専門メディアです。表示価格だけで予算を組むと出発前に総額が膨らむため、予約の前に全部を足した数字で判断します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kaigai-ryoko-total/
+- https://reiclam.github.io/factory-3/kaigai-ryoko-total/tool/
+- https://reiclam.github.io/factory-3/kaigai-ryoko-total/guide1/
+- https://reiclam.github.io/factory-3/kaigai-ryoko-total/guide2/
+- https://reiclam.github.io/factory-3/kaigai-ryoko-total/plans/
+- https://reiclam.github.io/factory-3/kaigai-ryoko-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

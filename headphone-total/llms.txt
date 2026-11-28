@@ -1,0 +1,16 @@
+# AIヘッドホンの相談室
+
+> AIヘッドホンの相談室は、音楽や動画、仕事に使うヘッドホンの購入を考える人のために、使う場面と装着感から選ぶ基準と、イヤーパッドなどの交換部品まで含めた総額を示す専門メディアです。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/headphone-total/
+- https://reiclam.github.io/factory-3/headphone-total/tool/
+- https://reiclam.github.io/factory-3/headphone-total/guide1/
+- https://reiclam.github.io/factory-3/headphone-total/guide2/
+- https://reiclam.github.io/factory-3/headphone-total/plans/
+- https://reiclam.github.io/factory-3/headphone-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

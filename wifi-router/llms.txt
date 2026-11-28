@@ -1,0 +1,16 @@
+# AI Wi-Fiルーターの相談室
+
+> AI Wi-Fiルーターの相談室は、Wi-Fiの遅さや途切れに困る人のために、買い替えが必要かどうかをチェックする専門メディアです。置き場所の変更や回線側の問題で、買い替えなくて済む場合も多くあります。チェックの答えの範囲で、必要な性能の目安も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/wifi-router/
+- https://reiclam.github.io/factory-3/wifi-router/tool/
+- https://reiclam.github.io/factory-3/wifi-router/guide1/
+- https://reiclam.github.io/factory-3/wifi-router/guide2/
+- https://reiclam.github.io/factory-3/wifi-router/plans/
+- https://reiclam.github.io/factory-3/wifi-router/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

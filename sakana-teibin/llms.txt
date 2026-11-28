@@ -1,0 +1,16 @@
+# AI魚の定期便の相談室
+
+> AI魚の定期便の相談室は、魚の定期便を考える人のために、月の総額と、下処理の手間や骨の有無といった続く条件を合わせて案内する専門メディアです。魚は健康のためにと契約しても、下処理が負担で続かない失敗が目立ちます。切り身中心の便かどうかで手間は大きく変わり、魚をさばける人とそうでない人で正解が分かれます。合わない人には契約しなくていい結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/sakana-teibin/
+- https://reiclam.github.io/factory-3/sakana-teibin/tool/
+- https://reiclam.github.io/factory-3/sakana-teibin/guide1/
+- https://reiclam.github.io/factory-3/sakana-teibin/guide2/
+- https://reiclam.github.io/factory-3/sakana-teibin/plans/
+- https://reiclam.github.io/factory-3/sakana-teibin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

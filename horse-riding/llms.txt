@@ -1,0 +1,16 @@
+# AI乗馬の相談室
+
+> AI乗馬の相談室は、乗馬を趣味として始めたい人のために、クラブの入会金・月会費・騎乗料・ライセンス取得の費用・道具代を総額で比べる専門メディアです。騎乗するたびに料金がかかる仕組みの読み方と、回数券との損益の分かれ目を扱います。自馬を持つ話ではなく、クラブの馬に乗る通い方の費用に絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/horse-riding/
+- https://reiclam.github.io/factory-3/horse-riding/tool/
+- https://reiclam.github.io/factory-3/horse-riding/guide1/
+- https://reiclam.github.io/factory-3/horse-riding/guide2/
+- https://reiclam.github.io/factory-3/horse-riding/plans/
+- https://reiclam.github.io/factory-3/horse-riding/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

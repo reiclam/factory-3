@@ -1,0 +1,16 @@
+# AI長寿祝いの相談室
+
+> AI長寿祝いの相談室は、還暦・古希・喜寿などの長寿祝いを計画する家族のために、食事会から品物、写真までの費用を祝い方別に計算する専門メディアです。本人が喜ぶ形を優先し、形式に寄せすぎない総額の組み立てを案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/chouju-iwai/
+- https://reiclam.github.io/factory-3/chouju-iwai/tool/
+- https://reiclam.github.io/factory-3/chouju-iwai/guide1/
+- https://reiclam.github.io/factory-3/chouju-iwai/guide2/
+- https://reiclam.github.io/factory-3/chouju-iwai/plans/
+- https://reiclam.github.io/factory-3/chouju-iwai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

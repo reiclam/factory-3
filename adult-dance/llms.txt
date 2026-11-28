@@ -1,0 +1,16 @@
+# AI大人のダンス相談室
+
+> AI大人のダンス相談室は、子どもの習い事ではなく、大人が趣味でダンスを始めるための費用を、月謝・シューズ・衣装・発表会の参加費まで含めて比べる専門メディアです。ジャンルごとの始めやすさや、発表会が任意かどうかの確認点も扱います。動画の自主練習で満足できる人には、スクールに入らなくていいという判断も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/adult-dance/
+- https://reiclam.github.io/factory-3/adult-dance/tool/
+- https://reiclam.github.io/factory-3/adult-dance/guide1/
+- https://reiclam.github.io/factory-3/adult-dance/guide2/
+- https://reiclam.github.io/factory-3/adult-dance/plans/
+- https://reiclam.github.io/factory-3/adult-dance/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

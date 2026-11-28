@@ -1,0 +1,16 @@
+# AIクロスバイクの相談室
+
+> AIクロスバイクの相談室は、通勤や日常の移動にクロスバイクを考える人のために、本体と鍵・ライト・スタンドなどの実用品まで含めた総額を計算する専門メディアです。ママチャリとの違いと、電動アシストでなくてよい場面も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/cross-bike-total/
+- https://reiclam.github.io/factory-3/cross-bike-total/tool/
+- https://reiclam.github.io/factory-3/cross-bike-total/guide1/
+- https://reiclam.github.io/factory-3/cross-bike-total/guide2/
+- https://reiclam.github.io/factory-3/cross-bike-total/plans/
+- https://reiclam.github.io/factory-3/cross-bike-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

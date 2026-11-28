@@ -1,0 +1,16 @@
+# AIロードバイクの相談室
+
+> AIロードバイクの相談室は、初めてのロードバイクを考える人のために、本体と別売りのペダル・シューズ・安全用品まで含めた総額を計算する専門メディアです。本体価格だけで判断すると、乗り出すまでの出費が読み違えます。通勤にも使える人と、週末の趣味だけの人で必要な構成を分けて示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/road-bike-total/
+- https://reiclam.github.io/factory-3/road-bike-total/tool/
+- https://reiclam.github.io/factory-3/road-bike-total/guide1/
+- https://reiclam.github.io/factory-3/road-bike-total/guide2/
+- https://reiclam.github.io/factory-3/road-bike-total/plans/
+- https://reiclam.github.io/factory-3/road-bike-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

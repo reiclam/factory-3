@@ -1,0 +1,16 @@
+# AI双眼鏡の相談室
+
+> AI双眼鏡の相談室は、バードウォッチングを始めたい人のために、双眼鏡の倍率と口径の読み方、観察用品まで含めた総額を示す専門メディアです。コンサートや旅行と兼用したい場合の選び方も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/binocular-bird/
+- https://reiclam.github.io/factory-3/binocular-bird/tool/
+- https://reiclam.github.io/factory-3/binocular-bird/guide1/
+- https://reiclam.github.io/factory-3/binocular-bird/guide2/
+- https://reiclam.github.io/factory-3/binocular-bird/plans/
+- https://reiclam.github.io/factory-3/binocular-bird/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

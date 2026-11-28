@@ -1,0 +1,16 @@
+# AIモニターの相談室
+
+> AIモニターの相談室は、パソコン用モニターの買い替えや追加で迷う人のために、用途と机の奥行きから合うサイズと解像度を判定する専門メディアです。大きい画面は正義ではなく、近すぎる大画面は首と目の負担になります。4Kが必要な用途も限られます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/monitor-fit/
+- https://reiclam.github.io/factory-3/monitor-fit/tool/
+- https://reiclam.github.io/factory-3/monitor-fit/guide1/
+- https://reiclam.github.io/factory-3/monitor-fit/guide2/
+- https://reiclam.github.io/factory-3/monitor-fit/plans/
+- https://reiclam.github.io/factory-3/monitor-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIフェリー旅行の総額室
+
+> AIフェリー旅行の総額室は、フェリーの乗船代に船室のグレード差、車両航送費、船内の食事、港までの交通を足して総額を計算する専門メディアです。寝ている間に移動できる価値と、所要時間の長さを並べて示し、飛行機＋レンタカー案と比較できる形で案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ferry-ryoko-total/
+- https://reiclam.github.io/factory-3/ferry-ryoko-total/tool/
+- https://reiclam.github.io/factory-3/ferry-ryoko-total/guide1/
+- https://reiclam.github.io/factory-3/ferry-ryoko-total/guide2/
+- https://reiclam.github.io/factory-3/ferry-ryoko-total/plans/
+- https://reiclam.github.io/factory-3/ferry-ryoko-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

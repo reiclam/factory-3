@@ -1,0 +1,16 @@
+# AI免許返納の相談室
+
+> AI免許返納の相談室は、運転免許返納の判断と返納後の移動手段（タクシー券・バス・送迎）の総額について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。返納をどう切り出すかと、返納後に通院や買い物の足をどう確保するか分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/menkyo-henno-fit/
+- https://reiclam.github.io/factory-3/menkyo-henno-fit/tool/
+- https://reiclam.github.io/factory-3/menkyo-henno-fit/guide1/
+- https://reiclam.github.io/factory-3/menkyo-henno-fit/guide2/
+- https://reiclam.github.io/factory-3/menkyo-henno-fit/plans/
+- https://reiclam.github.io/factory-3/menkyo-henno-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

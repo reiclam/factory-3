@@ -1,0 +1,16 @@
+# AIフットサルの相談室
+
+> AIフットサルの相談室は、大人がフットサルを始める・続けるための費用を、個人参加プログラムの料金、チームでのコート代分担、シューズやウェアの道具代まで含めて比べる専門メディアです。個サルと呼ばれる個人参加の仕組みや、チームを作る場合の集金の考え方も扱います。たまに参加するだけなら道具は最低限で足りることも示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/futsal-adult/
+- https://reiclam.github.io/factory-3/futsal-adult/tool/
+- https://reiclam.github.io/factory-3/futsal-adult/guide1/
+- https://reiclam.github.io/factory-3/futsal-adult/guide2/
+- https://reiclam.github.io/factory-3/futsal-adult/plans/
+- https://reiclam.github.io/factory-3/futsal-adult/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

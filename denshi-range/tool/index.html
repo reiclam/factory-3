@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>レンジ総額計算｜AI電子レンジの相談室</title><meta name="description" content="使い方に近いボタンを押すと、本体と引き取り・設置を含めた総額の目安が切り替わります。価格は目安の販売価格帯に基づく目安です。"><link rel="canonical" href="https://reiclam.github.io/factory-3/denshi-range/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI電子レンジの相談室"><meta property="og:title" content="レンジ総額計算｜AI電子レンジの相談室"><meta property="og:description" content="使い方に近いボタンを押すと、本体と引き取り・設置を含めた総額の目安が切り替わります。価格は目安の販売価格帯に基づく目安です。"><meta property="og:url" content="https://reiclam.github.io/factory-3/denshi-range/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI電子レンジの相談室", "url": "https://reiclam.github.io/factory-3/denshi-range/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'denshi-range'});
+function helped(a,e){try{var p={site:'denshi-range',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'denshi-range'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI電子レンジの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">機能の切り方</a><a href="../guide2/index.html">買い替えの段取り</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>レンジ総額計算</h1>
+<p>使い方に近いボタンを押すと、本体と引き取り・設置を含めた総額の目安が切り替わります。価格は目安の販売価格帯に基づく目安です。</p>
+<div class="answer"><div>まず答え（温めだけ構成の場合）</div><div class="big" id="total">総額の目安 20,800円</div><div id="detail">単機能レンジ（温め・解凍専用） 17,800円 ＋ 引き取り・設置 3,000円</div><div id="snote" style="margin-top:8px">多くの人はこの構成で十分です。オーブン機能は不要です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="warm" data-note="多くの人はこの構成で十分です。オーブン機能は不要です。">温めだけ構成</button><button class="scn" data-tags="oven" data-note="週末に焼き物をする家庭の標準構成です。">オーブンまで使う構成</button><button class="scn" data-tags="steam" data-note="総額が大きくなる構成です。蒸し料理の頻度が高い人だけ検討してください。">スチームで焼き物まで</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>単機能レンジ（温め・解凍専用）</td><td>17,800円</td><td>オーブン調理をしない人向け</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>オーブンレンジ（標準モデル）</td><td>34,800円</td><td>焼き菓子やグラタンを作る人向け</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>スチームオーブンレンジ</td><td>59,800円</td><td>蒸し料理と過熱水蒸気を使う人向け</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>耐熱レンジ台</td><td>6,800円</td><td>大型機を置く場所を作る場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>引き取り・設置</td><td>3,000円</td><td>古いレンジの引き取り込み</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "単機能レンジ（温め・解凍専用）", "price": 17800, "tags": ["warm"]}, {"name": "オーブンレンジ（標準モデル）", "price": 34800, "tags": ["oven"]}, {"name": "スチームオーブンレンジ", "price": 59800, "tags": ["steam"]}, {"name": "耐熱レンジ台", "price": 6800, "tags": ["steam"]}, {"name": "引き取り・設置", "price": 3000, "tags": ["warm", "oven", "steam"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI電子レンジの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

@@ -1,0 +1,16 @@
+# AI登山靴の相談室
+
+> AI登山靴の相談室は、登山靴そのものの購入を考える人のために、日帰りの低山から縦走までの用途別に、靴の種類と靴下・手入れ用品まで含めた総額を示す専門メディアです。スニーカーで足りる山と、登山靴が必要な山の境目も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/tozan-shoes/
+- https://reiclam.github.io/factory-3/tozan-shoes/tool/
+- https://reiclam.github.io/factory-3/tozan-shoes/guide1/
+- https://reiclam.github.io/factory-3/tozan-shoes/guide2/
+- https://reiclam.github.io/factory-3/tozan-shoes/plans/
+- https://reiclam.github.io/factory-3/tozan-shoes/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

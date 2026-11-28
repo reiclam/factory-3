@@ -1,0 +1,16 @@
+# AI両替とカード手数料の計算室
+
+> AI両替とカード手数料の計算室は、海外旅行のお金の使い方について、現金両替の実質レートと、クレジットカードの海外事務手数料、現地ATMの引き出し費用を、使う金額ごとに計算する専門メディアです。『カードが得』という一般論ではなく、自分の使う額での損得を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ryogae-card-fee/
+- https://reiclam.github.io/factory-3/ryogae-card-fee/tool/
+- https://reiclam.github.io/factory-3/ryogae-card-fee/guide1/
+- https://reiclam.github.io/factory-3/ryogae-card-fee/guide2/
+- https://reiclam.github.io/factory-3/ryogae-card-fee/plans/
+- https://reiclam.github.io/factory-3/ryogae-card-fee/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

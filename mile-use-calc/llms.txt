@@ -1,0 +1,16 @@
+# AIマイルの使い切り計算室
+
+> AIマイルの使い切り計算室は、貯まったマイルを「特典航空券に替えた場合の1マイルあたりの価値」で計算し、有効期限までに使い切る計画を立てる専門メディアです。貯め方の話ではなく、使う場面の損得——繁忙期の価値、諸税の現金払い、他用途への交換の目減り——を数字で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/mile-use-calc/
+- https://reiclam.github.io/factory-3/mile-use-calc/tool/
+- https://reiclam.github.io/factory-3/mile-use-calc/guide1/
+- https://reiclam.github.io/factory-3/mile-use-calc/guide2/
+- https://reiclam.github.io/factory-3/mile-use-calc/plans/
+- https://reiclam.github.io/factory-3/mile-use-calc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

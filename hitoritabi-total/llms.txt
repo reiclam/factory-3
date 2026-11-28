@@ -1,0 +1,16 @@
+# AI一人旅の総額室
+
+> AI一人旅の総額室は、一人旅で発生する1名利用の割増——宿の1名料金、ツアーの一人部屋追加、食事や体験の単価——を計算し、二人旅との差を見える化する専門メディアです。割高分をどう使うと満足に変わるか、配分の考え方も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/hitoritabi-total/
+- https://reiclam.github.io/factory-3/hitoritabi-total/tool/
+- https://reiclam.github.io/factory-3/hitoritabi-total/guide1/
+- https://reiclam.github.io/factory-3/hitoritabi-total/guide2/
+- https://reiclam.github.io/factory-3/hitoritabi-total/plans/
+- https://reiclam.github.io/factory-3/hitoritabi-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

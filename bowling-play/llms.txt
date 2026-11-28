@@ -1,0 +1,16 @@
+# AIボウリングの相談室
+
+> AIボウリングの相談室は、ボウリングを趣味として深めたい人のために、マイボールとシューズの購入費、ゲーム料金、リーグ戦の参加費までを含めた総額を比べる専門メディアです。ハウスボールで十分な頻度と、マイボールが効いてくる頻度の分かれ目を示します。天候に左右されない手軽さの裏で、ゲーム料金が継続費の中心になる点も扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/bowling-play/
+- https://reiclam.github.io/factory-3/bowling-play/tool/
+- https://reiclam.github.io/factory-3/bowling-play/guide1/
+- https://reiclam.github.io/factory-3/bowling-play/guide2/
+- https://reiclam.github.io/factory-3/bowling-play/plans/
+- https://reiclam.github.io/factory-3/bowling-play/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

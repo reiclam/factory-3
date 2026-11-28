@@ -1,0 +1,16 @@
+# AI介護休業の相談室
+
+> AI介護休業の相談室は、介護休業給付金の計算と収入影響、介護休暇との使い分けについて、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。介護休業給付金で給与のどれだけが戻り、社会保険料の扱いがどうなるか分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kaigo-kyugyo-calc/
+- https://reiclam.github.io/factory-3/kaigo-kyugyo-calc/tool/
+- https://reiclam.github.io/factory-3/kaigo-kyugyo-calc/guide1/
+- https://reiclam.github.io/factory-3/kaigo-kyugyo-calc/guide2/
+- https://reiclam.github.io/factory-3/kaigo-kyugyo-calc/plans/
+- https://reiclam.github.io/factory-3/kaigo-kyugyo-calc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

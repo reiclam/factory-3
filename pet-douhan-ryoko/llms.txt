@@ -1,0 +1,16 @@
+# AIペット同伴旅行の総額室
+
+> AIペット同伴旅行の総額室は、ペットと一緒に旅行する場合の追加費用——宿の同伴料、交通機関の手荷物料金、現地での食事の制約、必要な持ち物——を計算し、ペットホテルに預ける場合の総額とも比べる専門メディアです。連れていく・預けるの判断を金額と負担の両面で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/pet-douhan-ryoko/
+- https://reiclam.github.io/factory-3/pet-douhan-ryoko/tool/
+- https://reiclam.github.io/factory-3/pet-douhan-ryoko/guide1/
+- https://reiclam.github.io/factory-3/pet-douhan-ryoko/guide2/
+- https://reiclam.github.io/factory-3/pet-douhan-ryoko/plans/
+- https://reiclam.github.io/factory-3/pet-douhan-ryoko/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

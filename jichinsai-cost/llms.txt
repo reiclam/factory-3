@@ -1,0 +1,16 @@
+# AI地鎮祭・上棟式の相談室
+
+> AI地鎮祭・上棟式の相談室は、家を建てる施主のために、地鎮祭と上棟式にかかる費用を進め方別に計算する専門メディアです。神社への玉串料から職人への祝儀、近所への挨拶品まで、建築費とは別枠の総額を見えるようにします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/jichinsai-cost/
+- https://reiclam.github.io/factory-3/jichinsai-cost/tool/
+- https://reiclam.github.io/factory-3/jichinsai-cost/guide1/
+- https://reiclam.github.io/factory-3/jichinsai-cost/guide2/
+- https://reiclam.github.io/factory-3/jichinsai-cost/plans/
+- https://reiclam.github.io/factory-3/jichinsai-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

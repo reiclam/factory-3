@@ -1,0 +1,16 @@
+# AIウクレレの相談室
+
+> AIウクレレの相談室は、大人が趣味としてウクレレを始めたい人のために、サイズと材質の違い、チューナーやケースなどの小物まで含めた総額を示す専門メディアです。子ども用との違いも含め、大人の手に合う選び方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ukulele-start/
+- https://reiclam.github.io/factory-3/ukulele-start/tool/
+- https://reiclam.github.io/factory-3/ukulele-start/guide1/
+- https://reiclam.github.io/factory-3/ukulele-start/guide2/
+- https://reiclam.github.io/factory-3/ukulele-start/plans/
+- https://reiclam.github.io/factory-3/ukulele-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

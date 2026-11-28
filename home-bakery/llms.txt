@@ -1,0 +1,16 @@
+# AIホームベーカリーの相談室
+
+> AIホームベーカリーの相談室は、ホームベーカリーの購入を考える人のために、本体価格だけでなく粉・バター・イーストなどの材料費まで含めた総額を計算する専門メディアです。焼く頻度が低いと一斤あたりの費用は店のパンより高くなり、その場合は買わなくていいという結論も正直に出します。手ごねとの違いや、置き場所の問題も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/home-bakery/
+- https://reiclam.github.io/factory-3/home-bakery/tool/
+- https://reiclam.github.io/factory-3/home-bakery/guide1/
+- https://reiclam.github.io/factory-3/home-bakery/guide2/
+- https://reiclam.github.io/factory-3/home-bakery/plans/
+- https://reiclam.github.io/factory-3/home-bakery/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

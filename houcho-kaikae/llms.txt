@@ -1,0 +1,16 @@
+# AI包丁の相談室
+
+> AI包丁の相談室は、切れ味の落ちた包丁の買い替えを考える人のために、本体の価格だけでなく砥石や研ぎ直しの費用まで含めた総額を計算する専門メディアです。包丁は買い替える物ではなく研いで直す物でもあり、今の包丁が研ぎで復活するなら買い替えなくていいという結論も出します。素材と手入れの手間の違いも、総額と並べて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/houcho-kaikae/
+- https://reiclam.github.io/factory-3/houcho-kaikae/tool/
+- https://reiclam.github.io/factory-3/houcho-kaikae/guide1/
+- https://reiclam.github.io/factory-3/houcho-kaikae/guide2/
+- https://reiclam.github.io/factory-3/houcho-kaikae/plans/
+- https://reiclam.github.io/factory-3/houcho-kaikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

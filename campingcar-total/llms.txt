@@ -1,0 +1,16 @@
+# AIキャンピングカーの総額室
+
+> AIキャンピングカーの総額室は、キャンピングカーをレンタルで使い続ける場合と購入する場合の総額を、車両価格・税金・保険・車検・駐車場・メンテナンスまで含めて計算する専門メディアです。使う回数で結論が逆転する乗り物なので、回数の見通しから判定します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/campingcar-total/
+- https://reiclam.github.io/factory-3/campingcar-total/tool/
+- https://reiclam.github.io/factory-3/campingcar-total/guide1/
+- https://reiclam.github.io/factory-3/campingcar-total/guide2/
+- https://reiclam.github.io/factory-3/campingcar-total/plans/
+- https://reiclam.github.io/factory-3/campingcar-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

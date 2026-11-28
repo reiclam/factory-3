@@ -1,0 +1,16 @@
+# AI船釣りの相談室
+
+> AI船釣りの相談室は、船釣りを始めたい人のために、乗船料とは別に必要な道具と、レンタルタックルで済む範囲、自分の道具を持つ段階まで含めて総額を示す専門メディアです。狙う魚で道具が変わることも案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/funa-tsuri/
+- https://reiclam.github.io/factory-3/funa-tsuri/tool/
+- https://reiclam.github.io/factory-3/funa-tsuri/guide1/
+- https://reiclam.github.io/factory-3/funa-tsuri/guide2/
+- https://reiclam.github.io/factory-3/funa-tsuri/plans/
+- https://reiclam.github.io/factory-3/funa-tsuri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

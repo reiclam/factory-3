@@ -1,0 +1,16 @@
+# AIスーツケースの適合室
+
+> AIスーツケースの適合室は、スーツケースを泊数と移動手段、荷物の種類から判定する専門メディアです。機内持ち込みのサイズ条件、容量の目安、ハードとソフトの向き不向きを整理し、大きすぎて邪魔になる・小さすぎて土産が入らない失敗を防ぎます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/suitcase-fit/
+- https://reiclam.github.io/factory-3/suitcase-fit/tool/
+- https://reiclam.github.io/factory-3/suitcase-fit/guide1/
+- https://reiclam.github.io/factory-3/suitcase-fit/guide2/
+- https://reiclam.github.io/factory-3/suitcase-fit/plans/
+- https://reiclam.github.io/factory-3/suitcase-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

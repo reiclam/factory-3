@@ -1,0 +1,16 @@
+# AI旅行キャンセルの判断室
+
+> AI旅行キャンセルの判断室は、旅行をやめる・ずらす場面で、キャンセル料の発生段階、変更で逃げられるか、保険や補償の対象になるかをチェックする専門メディアです。感情ではなく、払う額と残る選択肢を並べて判断する材料を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ryoko-cancel-check/
+- https://reiclam.github.io/factory-3/ryoko-cancel-check/tool/
+- https://reiclam.github.io/factory-3/ryoko-cancel-check/guide1/
+- https://reiclam.github.io/factory-3/ryoko-cancel-check/guide2/
+- https://reiclam.github.io/factory-3/ryoko-cancel-check/plans/
+- https://reiclam.github.io/factory-3/ryoko-cancel-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

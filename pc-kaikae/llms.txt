@@ -1,0 +1,16 @@
+# AIパソコン買い替えの相談室
+
+> AIパソコン買い替えの相談室は、仕事と家庭用のパソコンの買い替えで迷う人のために、遅さの原因から買い替えの要否と機種のタイプを判定する専門メディアです。メモリ増設やSSD換装で数年延命できる状態も多く、ゲーミング用途ではない一般用途に絞って、過剰な性能を勧めません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/pc-kaikae/
+- https://reiclam.github.io/factory-3/pc-kaikae/tool/
+- https://reiclam.github.io/factory-3/pc-kaikae/guide1/
+- https://reiclam.github.io/factory-3/pc-kaikae/guide2/
+- https://reiclam.github.io/factory-3/pc-kaikae/plans/
+- https://reiclam.github.io/factory-3/pc-kaikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

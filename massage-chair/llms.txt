@@ -1,0 +1,16 @@
+# AIマッサージチェアの相談室
+
+> AIマッサージチェアの相談室は、マッサージチェアを検討する人のために、搬入・設置まで含めた総額を計算する専門メディアです。数十万円の買い物で一番多い失敗は「部屋に入らなかった」「思ったより場所を取る」ことです。本体の機能より先に、置けるかどうかを扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/massage-chair/
+- https://reiclam.github.io/factory-3/massage-chair/tool/
+- https://reiclam.github.io/factory-3/massage-chair/guide1/
+- https://reiclam.github.io/factory-3/massage-chair/guide2/
+- https://reiclam.github.io/factory-3/massage-chair/plans/
+- https://reiclam.github.io/factory-3/massage-chair/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

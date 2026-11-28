@@ -1,0 +1,16 @@
+# AI香典・ご祝儀の相談室
+
+> AI香典・ご祝儀の相談室は、結婚式のご祝儀や葬儀の香典の金額で迷う人のために、場面と関係から目安を判定する専門メディアです。金額だけでなく、避けるべき数字や表書き、渡すタイミングまで一緒に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kouden-goshugi/
+- https://reiclam.github.io/factory-3/kouden-goshugi/tool/
+- https://reiclam.github.io/factory-3/kouden-goshugi/guide1/
+- https://reiclam.github.io/factory-3/kouden-goshugi/guide2/
+- https://reiclam.github.io/factory-3/kouden-goshugi/plans/
+- https://reiclam.github.io/factory-3/kouden-goshugi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

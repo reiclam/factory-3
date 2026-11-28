@@ -1,0 +1,16 @@
+# AIエンディングノートの相談室
+
+> AIエンディングノートの相談室は、エンディングノートの選び方と遺言との役割分担、家族に残す情報の範囲について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。エンディングノートに法的効力があるのか、遺言と何を分担させるのか分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/ending-note-fit/
+- https://reiclam.github.io/factory-3/ending-note-fit/tool/
+- https://reiclam.github.io/factory-3/ending-note-fit/guide1/
+- https://reiclam.github.io/factory-3/ending-note-fit/guide2/
+- https://reiclam.github.io/factory-3/ending-note-fit/plans/
+- https://reiclam.github.io/factory-3/ending-note-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

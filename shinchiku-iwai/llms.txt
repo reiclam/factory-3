@@ -1,0 +1,16 @@
+# AI新築・引っ越し祝いの相談室
+
+> AI新築・引っ越し祝いの相談室は、新築祝いや引っ越し祝いの金額と品選びで迷う人のために、関係と住まいの形から目安を判定する専門メディアです。新築と賃貸では目安が違うこと、渡す時期の配慮まで一緒に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/shinchiku-iwai/
+- https://reiclam.github.io/factory-3/shinchiku-iwai/tool/
+- https://reiclam.github.io/factory-3/shinchiku-iwai/guide1/
+- https://reiclam.github.io/factory-3/shinchiku-iwai/guide2/
+- https://reiclam.github.io/factory-3/shinchiku-iwai/plans/
+- https://reiclam.github.io/factory-3/shinchiku-iwai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

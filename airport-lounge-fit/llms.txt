@@ -1,0 +1,16 @@
+# AI空港ラウンジの適合室
+
+> AI空港ラウンジの適合室は、空港ラウンジを使えるカードやサービスについて、年間の利用見込みと同伴者の有無、乗り継ぎの長さから、費用に見合うかを判定する専門メディアです。『持っていると便利』ではなく回数で判定し、元が取れない人には持たない結論を出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/airport-lounge-fit/
+- https://reiclam.github.io/factory-3/airport-lounge-fit/tool/
+- https://reiclam.github.io/factory-3/airport-lounge-fit/guide1/
+- https://reiclam.github.io/factory-3/airport-lounge-fit/guide2/
+- https://reiclam.github.io/factory-3/airport-lounge-fit/plans/
+- https://reiclam.github.io/factory-3/airport-lounge-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

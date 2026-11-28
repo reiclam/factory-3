@@ -1,0 +1,16 @@
+# AI施設探しの相談室
+
+> AI施設探しの相談室は、親の施設探しの進め方（種類の絞り込み・見学チェック・紹介業者の使い方）について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。施設の種類が多すぎて、親の状態に合う候補の絞り方が分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/shisetsu-sagashi-fit/
+- https://reiclam.github.io/factory-3/shisetsu-sagashi-fit/tool/
+- https://reiclam.github.io/factory-3/shisetsu-sagashi-fit/guide1/
+- https://reiclam.github.io/factory-3/shisetsu-sagashi-fit/guide2/
+- https://reiclam.github.io/factory-3/shisetsu-sagashi-fit/plans/
+- https://reiclam.github.io/factory-3/shisetsu-sagashi-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

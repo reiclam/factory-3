@@ -1,0 +1,16 @@
+# AIヨーグルトメーカーの相談室
+
+> AIヨーグルトメーカーの相談室は、ヨーグルトメーカーの購入を考える人のために、本体価格と牛乳・種菌の材料費を作る頻度で合計する専門メディアです。本体は手頃でも、食べる量が少なければ市販のヨーグルトの方が安く済み、その場合は買わなくていいという結論も正直に出します。甘酒や塩麹などの発酵調理に使う場合の総額も分けて示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/yogurt-maker/
+- https://reiclam.github.io/factory-3/yogurt-maker/tool/
+- https://reiclam.github.io/factory-3/yogurt-maker/guide1/
+- https://reiclam.github.io/factory-3/yogurt-maker/guide2/
+- https://reiclam.github.io/factory-3/yogurt-maker/plans/
+- https://reiclam.github.io/factory-3/yogurt-maker/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

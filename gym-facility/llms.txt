@@ -1,0 +1,16 @@
+# AIジム選びの相談室
+
+> AIジム選びの相談室は、24時間ジム・総合スポーツクラブ・公営ジムのどれに通うか迷う人のために、入会金・月会費・オプション・退会までの費用をまとめて計算する専門メディアです。ホームジムのように自宅へ機材を買う話ではなく、施設に通う契約の総額を扱います。週1回も行けない時期がある人には、契約しない方が得という結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/gym-facility/
+- https://reiclam.github.io/factory-3/gym-facility/tool/
+- https://reiclam.github.io/factory-3/gym-facility/guide1/
+- https://reiclam.github.io/factory-3/gym-facility/guide2/
+- https://reiclam.github.io/factory-3/gym-facility/plans/
+- https://reiclam.github.io/factory-3/gym-facility/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

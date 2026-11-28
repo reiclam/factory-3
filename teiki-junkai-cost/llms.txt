@@ -1,0 +1,16 @@
+# AI定期巡回サービスの相談室
+
+> AI定期巡回サービスの相談室は、定期巡回・随時対応型訪問介護看護の月額総額と向く家庭について、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。定額制の定期巡回が割高か割安か、普通の訪問介護との違いが分からないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/teiki-junkai-cost/
+- https://reiclam.github.io/factory-3/teiki-junkai-cost/tool/
+- https://reiclam.github.io/factory-3/teiki-junkai-cost/guide1/
+- https://reiclam.github.io/factory-3/teiki-junkai-cost/guide2/
+- https://reiclam.github.io/factory-3/teiki-junkai-cost/plans/
+- https://reiclam.github.io/factory-3/teiki-junkai-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

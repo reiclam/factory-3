@@ -1,0 +1,16 @@
+# AI大人の武道の相談室
+
+> AI大人の武道の相談室は、剣道・柔道・空手などを大人になってから始める・再開するための費用を、道場の月謝、道着や防具、昇級昇段の審査料まで含めて比べる専門メディアです。種目ごとに道具の価格差が大きい理由と、体験稽古で確かめる雰囲気の見方を扱います。子どもの習い事としての武道とは切り分け、大人の体力と目的に合った始め方を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/budo-dojo/
+- https://reiclam.github.io/factory-3/budo-dojo/tool/
+- https://reiclam.github.io/factory-3/budo-dojo/guide1/
+- https://reiclam.github.io/factory-3/budo-dojo/guide2/
+- https://reiclam.github.io/factory-3/budo-dojo/plans/
+- https://reiclam.github.io/factory-3/budo-dojo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

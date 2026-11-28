@@ -1,0 +1,16 @@
+# AIテーマパークの総額室
+
+> AIテーマパークの総額室は、テーマパーク旅行の費用を、入園チケットだけでなく、ホテル、現地の食事、グッズ、有料の時間短縮パス、交通まで含めて計算する専門メディアです。入園料の感覚で計画すると総額が数倍になる構造を見える化します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/themepark-total/
+- https://reiclam.github.io/factory-3/themepark-total/tool/
+- https://reiclam.github.io/factory-3/themepark-total/guide1/
+- https://reiclam.github.io/factory-3/themepark-total/guide2/
+- https://reiclam.github.io/factory-3/themepark-total/plans/
+- https://reiclam.github.io/factory-3/themepark-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

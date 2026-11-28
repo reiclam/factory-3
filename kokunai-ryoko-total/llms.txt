@@ -1,0 +1,16 @@
+# AI国内旅行の総額室
+
+> AI国内旅行の総額室は、国内旅行の予算を「交通・宿・食・現地の遊び」の4つに分けて先に計算する専門メディアです。行き先の魅力から入ると総額が膨らみがちなので、泊数と移動距離から無理のない配分を先に置き、配分に収まらない計画は行き先や泊数を組み替える提案をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kokunai-ryoko-total/
+- https://reiclam.github.io/factory-3/kokunai-ryoko-total/tool/
+- https://reiclam.github.io/factory-3/kokunai-ryoko-total/guide1/
+- https://reiclam.github.io/factory-3/kokunai-ryoko-total/guide2/
+- https://reiclam.github.io/factory-3/kokunai-ryoko-total/plans/
+- https://reiclam.github.io/factory-3/kokunai-ryoko-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

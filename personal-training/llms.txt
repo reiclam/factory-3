@@ -1,0 +1,16 @@
+# AIパーソナルトレーニングの相談室
+
+> AIパーソナルトレーニングの相談室は、マンツーマン指導のコース料金を、回数・期間・食事指導の有無まで含めて計算する専門メディアです。月額表示や短期集中のうたい文句ではなく、何回通って合計いくら払うかで比べます。自分でジム通いが続く人には、パーソナルは不要という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/personal-training/
+- https://reiclam.github.io/factory-3/personal-training/tool/
+- https://reiclam.github.io/factory-3/personal-training/guide1/
+- https://reiclam.github.io/factory-3/personal-training/guide2/
+- https://reiclam.github.io/factory-3/personal-training/plans/
+- https://reiclam.github.io/factory-3/personal-training/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIファンクラブの相談室
+
+> AIファンクラブの相談室は、スポーツチームやアーティストのファンクラブについて、年会費・入会金・特典の実際の利用価値・限定グッズへの支出まで含めて判断する専門メディアです。観戦やライブそのものの費用とは切り分け、クラブに入ること自体が得かどうかを、使う特典の数から計算します。特典を使わない年は更新しないという判断も扱います。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/fan-club-cost/
+- https://reiclam.github.io/factory-3/fan-club-cost/tool/
+- https://reiclam.github.io/factory-3/fan-club-cost/guide1/
+- https://reiclam.github.io/factory-3/fan-club-cost/guide2/
+- https://reiclam.github.io/factory-3/fan-club-cost/plans/
+- https://reiclam.github.io/factory-3/fan-club-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

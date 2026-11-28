@@ -1,0 +1,16 @@
+# AI出産祝い・内祝いの相談室
+
+> AI出産祝い・内祝いの相談室は、出産祝いにいくら包むか、もらった内祝いをどう返すかで迷う人のために、関係別に目安を判定する専門メディアです。金額だけでなく、連名の使い方や品物選びの注意点も一緒に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/shussan-iwai/
+- https://reiclam.github.io/factory-3/shussan-iwai/tool/
+- https://reiclam.github.io/factory-3/shussan-iwai/guide1/
+- https://reiclam.github.io/factory-3/shussan-iwai/guide2/
+- https://reiclam.github.io/factory-3/shussan-iwai/plans/
+- https://reiclam.github.io/factory-3/shussan-iwai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

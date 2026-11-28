@@ -1,0 +1,16 @@
+# AI介護タクシーの相談室
+
+> AI介護タクシーの相談室は、介護タクシーの運賃総額（介助料・車椅子対応・予約料）と介護保険タクシーの違いについて、売り手の案内だけでは見えにくい総額と条件を整理する専門メディアです。運賃のほかに介助料や迎車料が加わり、通院1回の総額が読めないという悩みに、計算とチェックで先に答えを置きます。「まだ買わなくていい」「まだ契約しなくていい」という結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-3/kaigo-taxi-cost/
+- https://reiclam.github.io/factory-3/kaigo-taxi-cost/tool/
+- https://reiclam.github.io/factory-3/kaigo-taxi-cost/guide1/
+- https://reiclam.github.io/factory-3/kaigo-taxi-cost/guide2/
+- https://reiclam.github.io/factory-3/kaigo-taxi-cost/plans/
+- https://reiclam.github.io/factory-3/kaigo-taxi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
