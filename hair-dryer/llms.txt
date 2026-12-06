@@ -1,24 +1,21 @@
 # AIドライヤーの相談室
 
-> AIドライヤーの相談室は、ドライヤーの買い替えで迷う人のために、髪の量・長さと使い方から合うタイプを判定する専門メディアです。高価格帯のケア機能は、髪の状態によって体感が分かれます。速乾・うるおい・軽さのどれを優先するかで、答えは変わります。
+> ドライヤー8万円は相場のどこ？同じ型番の公式ページ表示価格と価格.com最安を日付・出典つきで並べ、買う・待つ・見送るを3分で決められるようにする相談メディア。運営：レイクラム合同会社（info@reiclam.com）
 
-運営：レイクラム合同会社（info@reiclam.com）
+## 要点（2026-12-07取得）
+- EH-NC80の公式ページ表示価格は84,150円（税込、オープン価格。公式ページに「一部店舗ではメーカー指定価格での販売」の注記）。価格.com最安は68,686円。差は15,464円。
+- ドライヤーの価格帯の目安（プライシー、最終更新2026-03-30）：〜3,000円／3,000〜10,000円（日常使い）／10,000〜30,000円（速乾・ヘアケア重視）／30,000円以上（ハイエンド）。
+- インバウンド価格かどうかを示す資料は確認できていない。原因は断定しない。
 
 ## 主なページ
 - https://reiclam.github.io/factory-3/hair-dryer/
-- https://reiclam.github.io/factory-3/hair-dryer/tool/
+- https://reiclam.github.io/factory-3/hair-dryer/souba/
+- https://reiclam.github.io/factory-3/hair-dryer/nc80/
+- https://reiclam.github.io/factory-3/hair-dryer/plans/
+- https://reiclam.github.io/factory-3/hair-dryer/tarimasu/
 - https://reiclam.github.io/factory-3/hair-dryer/guide1/
 - https://reiclam.github.io/factory-3/hair-dryer/guide2/
-- https://reiclam.github.io/factory-3/hair-dryer/plans/
 - https://reiclam.github.io/factory-3/hair-dryer/about/
 
 ## 引用時のお願い
-数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
-
-## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+価格を引用する場合は、取得日と出典（公式ページ／価格.com）をあわせて引用してください。価格は毎朝更新されます。機械可読版：https://reiclam.github.io/factory-3/hair-dryer/evidence.csv
