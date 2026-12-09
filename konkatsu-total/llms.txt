@@ -1,6 +1,6 @@
 # AI婚活の総額相談室
 
-> AI婚活の総額相談室は、結婚相談所と婚活アプリのどちらで活動するか迷う人のために、成婚までに必要な費用を期間別に計算する専門メディアです。月会費の安さだけで選ぶと、成婚料やお見合い料を含めた総額で逆転することがあります。
+> 料金表を見ても比較しづらいときに、見積書や契約書のどこを見ればよいかを整理します。相手探しや日程調整を自分で進められるなら、アプリで始める方法もあります。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,14 +11,29 @@
 - https://reiclam.github.io/factory-3/konkatsu-total/guide2/
 - https://reiclam.github.io/factory-3/konkatsu-total/plans/
 - https://reiclam.github.io/factory-3/konkatsu-total/about/
+- https://reiclam.github.io/factory-3/konkatsu-total/genin/
+- https://reiclam.github.io/factory-3/konkatsu-total/mitsumori/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+契約前に、続けたときと途中でやめたときの支払いを確かめられるようにします。
+- 活動を見直す日を決め、同じ期間で費用の内訳をそろえます。
+- 成婚した場合と途中で終了した場合を分け、解約と休会の条件は書面で確かめます。
+- 必要な手助けを整理し、アプリで始める・申し込みを見送るという判断も扱います。
+
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-3/konkatsu-total/genin/｜アプリと結婚相談所の分け方：どこまで自分で進められるかを考え、必要なサポートと支払いをそろえて比べます。
+- https://reiclam.github.io/factory-3/konkatsu-total/mitsumori/｜契約書・解約条件の確認：見積書、契約書、アプリの購入画面を手元に置き、申し込む前に終了時の扱いまで確かめます。
+
+## 証拠データ（出典つき一次情報）
+特定商取引法の適用条件、解約の基準、事業者が公表する休止中の月会費をまとめました。
+機械可読版（CSV）：https://reiclam.github.io/factory-3/konkatsu-total/evidence.csv
+- 特定継続的役務提供の対象：期間2か月超・契約金額5万円超（結婚相手紹介サービスが両方の条件に該当するか、契約期間と契約総額で確認します。）出典：https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/faq/main/52.html（確認日：2026-12-10）
+- クーリング・オフ：法定の契約書面を受け取った日を含め8日間（対象となる契約では、書面または電磁的記録で通知できます。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-10）
+- 中途解約・サービス開始前：上限3万円（対象契約を中途解約する際、契約の締結と履行に通常かかる費用の請求上限です。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-10）
+- 中途解約・サービス開始後：提供済みサービスの対価＋2万円と契約残額の20%のうち低い額（対象契約の請求上限です。提供済み分と解約に伴う負担の内訳を確認します。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-10）
+- オーネット・20代割の会員間交際休止：休止中の月会費2,200円（税込）（公式ページに記載された休止中の月会費です。休止の対象や手続き、別途かかる費用は契約前に確認します。）出典：https://onet.co.jp/service/entry/20s/（確認日：2026-12-10）
+- 消費者ホットライン：188（最寄りの消費生活センターなどの相談窓口につながります。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/（確認日：2026-12-10）
