@@ -1,24 +1,51 @@
 # AI料理教室の相談室
 
-> AI料理教室の相談室は、料理教室に通いたいけれど月謝の表示だけでは総額が分からない人のために、入会金・月謝・材料費を通う期間で合計する専門メディアです。教室によっては材料費が別払いだったり、振替に条件があったりします。体験だけで十分な人には、入会しなくていいという結論も含めて案内します。
+> ここでは料理全般の基礎、献立の組み方、火加減を扱います。パン・お菓子作りと自宅のオーブンなどの設備は「AIパン・お菓子教室の相談室」で扱います。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
 ## 主なページ
-- https://reiclam.github.io/factory-3/ryouri-kyoshitsu/
-- https://reiclam.github.io/factory-3/ryouri-kyoshitsu/tool/
-- https://reiclam.github.io/factory-3/ryouri-kyoshitsu/guide1/
-- https://reiclam.github.io/factory-3/ryouri-kyoshitsu/guide2/
-- https://reiclam.github.io/factory-3/ryouri-kyoshitsu/plans/
-- https://reiclam.github.io/factory-3/ryouri-kyoshitsu/about/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/tool/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/guide1/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/guide2/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/plans/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/about/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/taiken/
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+月謝だけでは分からない支払額を整理します。
+- 入会金に、月謝×月数またはコース料金を足します。材料費込みなら加算せず、別払いなら各回の材料費と必須の持ち物代も加えます。
+- たとえば卵焼きなら、自分で火を調節して巻ける回かを聞きます。家でも作れたら、その一回で目的は達成です。
+- 動画を止めながら夕食を作り、翌日も同じ焼き加減にできれば入会は見送れます。献立の組み方や火を弱める瞬間に迷うなら、講師に見てもらう場面をメモします。
+ABCクッキングスタジオの料金は表示の読み方の実例です。各教室の料金は個別に決まり、この例は共通の公定額ではありません。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/taiken/｜体験・単発で足りる？：習いたい一品を決めてから予約します。
+- https://reiclam.com/factory-3/ryouri-kyoshitsu/keiyaku/｜料理教室を途中でやめるとき：規約と申し込んだ経緯を手元に残します。
+
+## 証拠データ（出典つき一次情報）
+金額は教室の公式発表に掲載された実例です。申込先の料金表と規約で、ご自身の条件を確かめてください。
+機械可読版（CSV）：https://reiclam.com/factory-3/ryouri-kyoshitsu/evidence.csv
+- ABCクッキングスタジオの通常入会金：13,200円（税込）（キャンペーンページに掲載された通常の入会金。）出典：https://www.abc-cooking.co.jp/campaign/202606_u25/（確認日：2026-12-15）
+- ABCクッキングスタジオ 料理バリエーションクラス：6回 40,458円（税込）／12回 75,504円（税込）（通常料金の表示例。入会金の適用条件も別に確認します。）出典：https://www.abc-cooking.co.jp/campaign/202606_u25/（確認日：2026-12-15）
+- ABCクッキングスタジオの体験レッスン：550円（税込）（初めての方、1人1回。）出典：https://www.abc-cooking.co.jp/board/start_1day.html（確認日：2026-12-15）
+- ABCクッキングスタジオの1dayレッスン：入会金不要・1回完結（FAQによると何度でも参加できます。回ごとの受講料は予約画面で確認します。）出典：https://www.abc-cooking.co.jp/board/start_1day.html（確認日：2026-12-15）
+- 特定継続的役務提供の対象：料理教室は指定7役務の対象外（指定役務はエステティック、美容医療、語学教室、家庭教師、学習塾、パソコン教室、結婚相手紹介サービスです。料理教室にはこの制度のクーリング・オフは適用されません。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-15）
+- 通信販売での申し込み：法定クーリング・オフの制度なし（解約・返金条件を申込画面で保存します。）出典：https://www.no-trouble.caa.go.jp/what/mailorder/（確認日：2026-12-15）
+- 別の法律で定める解約料の制限：消費者契約法第9条（消費者契約法第9条では、契約解除に伴う違約金や予定損害賠償の合計が、同種契約の解除で事業者に生じる平均的な損害を超える場合、超過部分の条項が無効です。請求を受けたときは算定根拠の概要を尋ねられます。）出典：https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/annotations/assets/consumer_system_cms203_230915_16.pdf（確認日：2026-12-15）
+- 契約や退会の相談先：消費者ホットライン188（身近な消費生活相談窓口への案内です。規約、申込書、請求や連絡の記録を用意すると経緯を伝えやすくなります。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/damage/（確認日：2026-12-15）
+
+## 質問と答え（よくある相談）
+- Q: 月謝のほかに何を払う？
+  A: 入会金に、月謝×月数またはコース料金を足します。材料費込みなら加算せず、別払いなら各回の材料費と必須の持ち物代も加えます。
+- Q: 体験だけでいい？
+  A: たとえば卵焼きなら、自分で火を調節して巻ける回かを聞きます。家でも作れたら、その一回で目的は達成です。
+- Q: 動画で十分か迷ったら？
+  A: 動画を止めながら夕食を作り、翌日も同じ焼き加減にできれば入会は見送れます。献立の組み方や火を弱める瞬間に迷うなら、講師に見てもらう場面をメモします。
+- Q: 途中でやめるには？
+  A: 次回の引落しを止める締切と必要な手続き、残った回数の精算方法を規約で確かめます。
