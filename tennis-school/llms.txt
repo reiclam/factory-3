@@ -1,24 +1,48 @@
 # AIテニススクールの相談室
 
-> AIテニススクールの相談室は、大人がテニスを始める・再開するための費用を、スクール月謝と道具とコート利用料の合算で比べる専門メディアです。スクールに通わず仲間とコートを借りる形や、インドアとアウトドアの料金差も扱います。ラケットを買う前にレンタルで続けられるか確かめる順番も含め、無駄のない始め方を示します。
+> 初めての方も、久しぶりに再開する方も、まずは振替の空き枠を見て、ラケットとシューズを借りて試しましょう。入会時の費用と退会の締め日を確かめ、仲間とコートを借りる方法とも比べられます。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
 ## 主なページ
-- https://reiclam.github.io/factory-3/tennis-school/
-- https://reiclam.github.io/factory-3/tennis-school/tool/
-- https://reiclam.github.io/factory-3/tennis-school/guide1/
-- https://reiclam.github.io/factory-3/tennis-school/guide2/
-- https://reiclam.github.io/factory-3/tennis-school/plans/
-- https://reiclam.github.io/factory-3/tennis-school/about/
+- https://reiclam.com/factory-3/tennis-school/
+- https://reiclam.com/factory-3/tennis-school/tool/
+- https://reiclam.com/factory-3/tennis-school/guide1/
+- https://reiclam.com/factory-3/tennis-school/guide2/
+- https://reiclam.com/factory-3/tennis-school/plans/
+- https://reiclam.com/factory-3/tennis-school/about/
+- https://reiclam.com/factory-3/tennis-school/furikae/
+- https://reiclam.com/factory-3/tennis-school/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+「来週休んだら、次はいつ打てる？」から考えます。
+- 振替を使える場合と失効する場合を比べます。
+- 道具を試す順番と、初回の支払いの内訳を示します。
+- 退会の手続きと、入会せずに練習する方法も扱います。
+料金の実例には対象と確認日を添えます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.com/factory-3/tennis-school/furikae/｜振替を使い切れる？ 実質の1回単価の見方：次に休みそうな日をカレンダーで選びます。
+- https://reiclam.com/factory-3/tennis-school/keiyaku/｜テニススクールの解約と退会の締め日：「この月末で辞めるなら、いつまでに、どこで手続きしますか」と入会前に聞きます。
+
+## 証拠データ（出典つき一次情報）
+ルネサンスの初回支払いには入会金・事務手数料と月会費が含まれます。入会金と事務手数料は入会時の費用で、月謝とは別です。
+機械可読版（CSV）：https://reiclam.com/factory-3/tennis-school/evidence.csv
+- 入会金：3,300円（税込）（初回支払いのうち、月会費とは別にかかる費用。）出典：https://www.s-re.jp/school/tennis/faq/（確認日：2026-12-15）
+- 事務手数料：6,050円（税込）（初回支払いのうち、月会費とは別にかかる費用。）出典：https://www.s-re.jp/school/tennis/faq/（確認日：2026-12-15）
+- 名古屋熱田24の月会費：13,860円（税込）（成人・平日昼間の初級～中級、80分。1期2か月8週制の場合の月4回分。）出典：https://www.s-re.jp/nagoya-atsuta/school/tennis/（確認日：2026-12-15）
+- 特定継続的役務提供：テニススクールは指定7役務の対象外（この制度のクーリング・オフは適用されません。）出典：https://www.no-trouble.caa.go.jp/what/continuousservices/（確認日：2026-12-15）
+- 通信販売での申込み：法定クーリング・オフなし（申込画面の解約条件を保存します。）出典：https://www.no-trouble.caa.go.jp/what/mailorder/（確認日：2026-12-15）
+- 解約料の限度：消費者契約法第9条（消費者契約法第9条では、解除に伴う違約金と損害賠償予定額の合計のうち、解除時期などの区分に応じて同種の契約で事業者に生じる平均的な損害を超える部分が無効です。請求の計算方法を尋ね、規約と明細を手元に相談しましょう。）出典：https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/annotations/assets/consumer_system_cms203_230915_16.pdf（確認日：2026-12-15）
+- 退会や請求の相談：消費者ホットライン188（身近な消費生活相談窓口につながります。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/damage/（確認日：2026-12-15）
+
+## 質問と答え（よくある相談）
+- Q: 振替自由なら安心？
+  A: 自分の級で通える時間に空席があるかが決め手です。欠席の連絡期限も聞きましょう。
+- Q: 体験日に道具を買う？
+  A: まずラケットとシューズを借りて、通常のレッスンでも使えるか聞きます。
+- Q: 初回の請求が月謝より多いのはなぜ？
+  A: 入会金と事務手数料を分け、月会費が何か月分含まれるか確認します。
