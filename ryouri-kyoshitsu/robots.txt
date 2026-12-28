@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://reiclam.com/factory-3/ryouri-kyoshitsu/sitemap.xml
